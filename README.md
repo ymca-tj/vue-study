@@ -1,44 +1,30 @@
-# portfolio
+# vue-study 前端练习项目
+## 项目简介
+基于 Vite + Vue3 搭建的前端学习练习项目，用于巩固 HTML/CSS/JavaScript 基础与 Vue 组件化开发，同时对比学习鸿蒙 ArkTS 开发思路，完整使用 Git 进行版本管理并托管至 GitHub。
 
-This template should help get you started developing with Vue 3 in Vite.
+## 技术栈
+- 基础：HTML5 / CSS3 / JavaScript
+- 框架：Vue3 + Vite
+- 工程工具：Git / Git Bash
+- 拓展学习：HarmonyOS ArkTS、hvigor 构建工具
 
-## Recommended IDE Setup
+## 项目目录说明
+vue-study/
+├── src/                # 项目源码目录
+│   ├── views/          # 页面视图文件
+│   │   └── Home.vue    # 首页页面组件
+│   ├── router/         # 路由配置文件
+├── vite.config.js      # Vite 项目配置文件
+├── .gitignore          # Git 忽略文件配置（过滤 node\_modules、缓存文件）
+└── README.md           # 项目说明文档
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
-
-```sh
+## 本地运行步骤
+1. 克隆仓库到本地
+```bash
+git clone https://github.com/ymca-tj/vue-study.git
+2.进入项目文件夹
+cd vue-study
+3.安装项目依赖
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
+4.启动开发服务
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
-
-### Lint with [ESLint](https://eslint.org/)
-
-```sh
-npm run lint
-```
