@@ -1,0 +1,4 @@
+node_modules/
+.hvigor/project_caches/
+build/
+ohos-build/
